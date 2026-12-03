@@ -1,0 +1,8 @@
+/build*/
+/dist/
+/pcc
+/pcc.exe
+__pycache__/
+
+/a.exe
+/a.out

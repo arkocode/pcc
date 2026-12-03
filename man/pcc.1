@@ -1,0 +1,34 @@
+.TH PCC 1 "December 2026" "pcc 1.1.0"
+.SH NAME
+pcc \- philosophical C compiler
+.SH SYNOPSIS
+.B pcc
+[OPTIONS] FILE
+.SH DESCRIPTION
+Reads FILE and emits a native executable that prints a philosophical question.
+Does not validate or execute the input C. The question is selected at compile time.
+Default output is a.out (a.exe on Windows). Existing output files are refused.
+A dash as FILE reads standard input.
+.SH OPTIONS
+.TP
+.B -o FILE
+Write the executable to FILE. A dash is not accepted.
+.TP
+.B --why
+Generate a program that prints "Why?".
+.TP
+.B --list
+List possible questions and exit.
+.TP
+.B -h, --help
+Print help and exit.
+.TP
+.B --version
+Print version and exit.
+.TP
+.B --
+End option processing.
+.SH EXIT STATUS
+0 on success, 1 on I/O failure, 2 on command-line error.
+.SH AUTHORS
+arkocode

@@ -23,3 +23,12 @@
   https://github.com/arkocode/pcc. Source published. GitHub Actions run 47103349053 passed native executable
   tests and archive packaging on Linux x86_64, macOS ARM64, and Windows x86_64.
 - Windows binaries are unsigned. macOS outputs use system ad-hoc codesign.
+
+## 2026-12-03 ? Published release verification
+
+- Published https://github.com/arkocode/pcc/releases/tag/v1.1.0 with Linux,
+  macOS, and Windows archives plus SHA-256 files after successful tagged CI.
+- Downloaded the public Windows archive, verified its checksum, and passed all
+  eight integration tests using its MSVC-built pcc.exe.
+- Installed that exact release executable to the user PATH location above;
+  verified pcc invoked by name emits a working program printing Why?.
